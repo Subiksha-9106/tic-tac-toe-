@@ -1,0 +1,6 @@
+{
+  "name": "Tic Tac Toe — Python Tkinter Edition",
+  "description": "Interactive two-player dark-themed Tic Tac Toe game with complete downloadable Python Tkinter desktop source code, VS Code setup guide, and game logic walkthrough.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
